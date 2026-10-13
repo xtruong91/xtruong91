@@ -34,8 +34,8 @@ Focused on power optimization, real-time control, and efficient resource use
 
 🔹 Cloud & data integration via MQTT, HTTP/HTTPS, and Python automation
 
-🧠 Secondary Expertise
-🔸 Simulation & Modeling
+- Secondary Expertise 
+- Simulation & Modeling 
 
 🔹 MATLAB/Simulink for control, signal processing, and dynamic systems
 - LTSpice, Multisim, Proteus for analog/digital circuit simulation
